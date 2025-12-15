@@ -35,3 +35,58 @@ public class Main {
 }
 
 Short answer: class is like a blueprint, and an object is the actual product built from it. For example, a Car class defines properties and behaviors, while my Honda Civic is an object of that class. OOP allows us to model real‑world entities in code, making programs more modular and reusable.
+
+🏛 The Four Pillars of OOP
+1. Encapsulation
+- Definition: Wrapping data (fields) and methods (behavior) together, restricting direct access to data.
+- Real‑world analogy: A bank account — you can deposit/withdraw, but you can’t directly change the balance.
+- Code (Java):
+class BankAccount {
+    private double balance;   // hidden data
+
+    public void deposit(double amount) { balance += amount; }
+    public double getBalance() { return balance; }
+}
+class BankAccount {
+    private double balance;   // hidden data
+
+    public void deposit(double amount) { balance += amount; }
+    public double getBalance() { return balance; }
+
+}
+
+2. Inheritance
+- Definition: One class derives properties/behaviors from another.
+- Real‑world analogy: A child inherits traits from a parent.
+- Code (Java):
+
+class Vehicle { void start() { System.out.println("Starting..."); } }
+class Car extends Vehicle { void honk() { System.out.println("Beep!"); } }
+
+3. Polymorphism
+- Definition: Same method name, different implementations.
+- Real‑world analogy: “Draw” means different things for a circle vs. a rectangle.
+- Code (Java):
+
+class Shape { void draw() { System.out.println("Drawing shape"); } }
+class Circle extends Shape { void draw() { System.out.println("Drawing circle"); } }
+
+4. Abstraction
+- Definition: Hiding implementation details, showing only essential features.
+- Real‑world analogy: Driving a car — you use the steering wheel and pedals without knowing engine details.
+- Code (Java):
+abstract class Animal {
+    abstract void sound();   // abstract method
+}
+class Dog extends Animal {
+    void sound() { System.out.println("Woof!"); }
+}
+
+OP is built on four pillars: Encapsulation (hiding data), Inheritance (reusing code), Polymorphism (same interface, different behavior), and Abstraction (hiding complexity). For example, a Car class can encapsulate speed, inherit from Vehicle, override methods to show polymorphism, and abstract away engine details so the driver only sees controls.
+
+
+
+
+
+
+
